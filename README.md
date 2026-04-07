@@ -2,6 +2,20 @@
 
 This folder holds your **Quick Reference & Templates** in one place so you can version it, search it, and copy snippets into projects.
 
+## Publish to GitHub (one-time)
+
+If the remote repo does not exist yet:
+
+1. On GitHub: **New repository** → name it **`claude`** (empty, no README).
+2. Then run:
+
+```bash
+cd ~/Documents/GitHub/claude
+git push -u origin main
+```
+
+Remote is already set to `https://github.com/jakecook1414-cmd/claude.git`. To use a different account or SSH, run `git remote set-url origin <your-url>`.
+
 ## Contents
 
 | Path | Purpose |
