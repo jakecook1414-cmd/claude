@@ -1,0 +1,8 @@
+{
+  "task_name": "Daily Trading Briefing - 8 AM",
+  "prompt": "Generate a trading briefing:\n    1. Pull NVDA last 24 hrs (5-min, 15-min, 1h, daily)\n    2. Calculate RSI(14), MACD, BB(20,2)\n    3. Read ~/trading/positions.csv for open positions\n    4. Assess: Risk level, P&L, breakeven\n    5. Generate briefing with market setup, position status, action items\n    Save to ~/trading/daily_brief_[DATE].md",
+  "frequency": "Daily",
+  "time": "08:00 AM",
+  "folder_access": ["~/trading", "~/trading-analysis"],
+  "enabled": true
+}

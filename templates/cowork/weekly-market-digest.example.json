@@ -1,0 +1,9 @@
+{
+  "task_name": "Weekly Market Digest - Friday 5 PM",
+  "prompt": "Compile weekly market digest:\n    1. Top performing sectors (stocks, crypto, commodities)\n    2. NVDA performance & technical setup\n    3. Fed news & interest rate implications\n    4. VIX level & volatility trends\n    5. My portfolio performance summary\n    6. Next week's key economic calendar\n    Save to ~/trading/weekly_digest_[WEEK].md",
+  "frequency": "Weekly",
+  "day": "Friday",
+  "time": "17:00",
+  "folder_access": ["~/trading", "~/Documents"],
+  "enabled": true
+}

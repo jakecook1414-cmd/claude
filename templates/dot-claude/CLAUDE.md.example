@@ -1,0 +1,33 @@
+# [Project name]
+
+## Status
+
+- GitHub repo: [URL or org/repo]
+- Current blockers: [list]
+
+## Key context
+
+- Domain / product: [e.g. example.com — consumer app]
+- Stack: [e.g. Vite, React, Node, Python]
+- Brand / tone (if relevant): [colors, fonts, voice]
+
+## Build & deploy
+
+```bash
+# [Adjust to your project]
+npm install
+npm run build
+npm run test
+```
+
+## Key files & conventions
+
+- Entry / routes: [paths]
+- Styles / design tokens: [paths]
+- Env / secrets: [what lives in .env, never commit]
+
+## Rules for agents
+
+- Prefer small, testable commits.
+- Do not commit secrets or API keys.
+- Match existing formatting and patterns in the repo.
