@@ -1,6 +1,9 @@
 # Claude ecosystem playbook
 
-This folder holds your **Quick Reference & Templates** in one place so you can version it, search it, and copy snippets into projects.
+This folder holds **strategy guides**, **quick-reference snippets**, and **copy-paste templates** for Claude Chat, Claude Code, and Cowork.
+
+**Read first:** [docs/SETUP_GUIDE.md](docs/SETUP_GUIDE.md) — when to use each tool, token habits, week-one checklist, troubleshooting.  
+**Snippets & prompts:** [docs/QUICK_REFERENCE.md](docs/QUICK_REFERENCE.md) — commands, Cowork task text, prompt library.
 
 ## Publish to GitHub (one-time)
 
@@ -20,16 +23,22 @@ Remote is already set to `https://github.com/jakecook1414-cmd/claude.git`. To us
 
 | Path | Purpose |
 |------|---------|
-| [docs/QUICK_REFERENCE.md](docs/QUICK_REFERENCE.md) | Full command / prompt / template reference (your document) |
-| [templates/dot-claude/CLAUDE.md.example](templates/dot-claude/CLAUDE.md.example) | Generic `.claude/CLAUDE.md` — copy to any repo and fill in |
-| [templates/dot-claude/settings.json.example](templates/dot-claude/settings.json.example) | Example Claude Code hooks — **tune per project** (see notes below) |
-| [templates/cowork/](templates/cowork/) | Example scheduled-task JSON shapes for Cowork-style workflows |
+| [docs/SETUP_GUIDE.md](docs/SETUP_GUIDE.md) | **Setup & efficiency guide** — tool roles, integration workflows, checklists, token budget, troubleshooting |
+| [docs/QUICK_REFERENCE.md](docs/QUICK_REFERENCE.md) | Command / prompt / Cowork templates (quick lookup) |
+| [templates/dot-claude/CLAUDE.md.example](templates/dot-claude/CLAUDE.md.example) | Generic `.claude/CLAUDE.md` for any repo |
+| [templates/dot-claude/CLAUDE.kainos-landing.example.md](templates/dot-claude/CLAUDE.kainos-landing.example.md) | Sample `CLAUDE.md` for a Kainos-style landing page |
+| [templates/dot-claude/home-claude.json.example](templates/dot-claude/home-claude.json.example) | Copy to **`~/.claude.json`** for default model env vars (verify names in current docs) |
+| [templates/dot-claude/settings.json.example](templates/dot-claude/settings.json.example) | Basic Prettier + `tsc` hooks |
+| [templates/dot-claude/settings.hooks-skiplib.example.json](templates/dot-claude/settings.hooks-skiplib.example.json) | Hooks variant with `tsc --skipLibCheck` + echo (from setup guide) |
+| [templates/dot-claude/HOOKS_NOTES.md](templates/dot-claude/HOOKS_NOTES.md) | Why hooks need per-project tuning |
+| [templates/cowork/](templates/cowork/) | Example scheduled-task JSON shapes |
 
 ## How to use
 
-1. **Reference only:** Open `docs/QUICK_REFERENCE.md` when you need prompts or bash one-liners.
-2. **New project:** `mkdir -p .claude && cp templates/dot-claude/CLAUDE.md.example .claude/CLAUDE.md` then edit.
-3. **Hooks:** Copy `settings.json.example` only if the project already has Prettier / TypeScript set up; adjust matchers and commands (see `templates/dot-claude/HOOKS_NOTES.md`).
+1. **Onboarding:** Skim `docs/SETUP_GUIDE.md`, then use `docs/QUICK_REFERENCE.md` as a cheat sheet.
+2. **New project:** `mkdir -p .claude && cp templates/dot-claude/CLAUDE.md.example .claude/CLAUDE.md` (or the Kainos landing sample) and edit.
+3. **Global Claude Code prefs:** `cp templates/dot-claude/home-claude.json.example ~/.claude.json` — confirm variable names against current Claude Code documentation.
+4. **Hooks:** Copy a `settings*.example.json` only if Prettier/TS fit your stack; read `HOOKS_NOTES.md` first.
 
 ## Review notes (important)
 
@@ -40,4 +49,4 @@ Remote is already set to `https://github.com/jakecook1414-cmd/claude.git`. To us
 
 ---
 
-*Original content preserved in `docs/QUICK_REFERENCE.md`.*
+Playbook content lives in `docs/`; machine-readable templates live in `templates/`.
